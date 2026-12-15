@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Personas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Registro de Personas</h1>
+
+        <form class="card form-grid">
+            <div class="campo">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Ramón" required>
+            </div>
+
+            <div class="campo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" min="0" max="150" placeholder="Ej. 34">
+            </div>
+
+            <div class="campo">
+                <label for="ciudad">Ciudad</label>
+                <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Quito">
+            </div>
+
+            <div class="campo">
+                <label for="telefono">Teléfono</label>
+                <input type="text" id="telefono" name="telefono" placeholder="Ej. 0999999999">
+            </div>
+
+            <div class="campo">
+                <label for="sexo">Sexo</label>
+                <select id="sexo" name="sexo">
+                    <option value="">-- Seleccionar --</option>
+                    <option value="M">M</option>
+                    <option value="F">F</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="campo">
+                <label for="fechanac">Fecha Nac.</label>
+                <input type="date" id="fechanac" name="fechanac">
+            </div>
+
+            <div class="campo">
+                <label for="salario">Salario</label>
+                <input type="number" id="salario" name="salario" step="0.01" min="0" placeholder="0.00">
+            </div>
+
+            <div class="campo">
+                <label for="profesion">Profesión</label>
+                <input type="text" id="profesion" name="profesion" placeholder="Ej. Ingeniero">
+            </div>
+
+            <div class="campo acciones-form">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+                <button type="reset" class="btn btn-secondary">Limpiar</button>
+            </div>
+        </form>
+
+        <section class="card table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>codigo</th>
+                        <th>nombre</th>
+                        <th>edad</th>
+                        <th>CIUDAD</th>
+                        <th>TELEFONO</th>
+                        <th>SEXO</th>
+                        <th>EMAIL</th>
+                        <th>FECHANAC</th>
+                        <th>SALARIO</th>
+                        <th>PROFESION</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>ramon</td>
+                        <td>34</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Rosita Oleira Souza</td>
+                        <td>22</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>ROXANA ELZABETH RODRIGUEZ ALVARADO</td>
+                        <td>45</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
